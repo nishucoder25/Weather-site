@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather_Site</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+    <div class="pagecontainer">
+         <div class="pagesearch">
+            <form action="">
+                <input type="text" placeholder="Search for a city..." class="input">
+            </form>
+        </div>
+
+         <div class="mainpage">
+            <i class="fa-solid fa-location-dot location"></i>
+            <div class="city"></div>
+            <p class="state text a"></p>
+            <p class="country text"></p>
+
+            <div class="img moon">
+                <img src="" alt="">
+            </div>
+            <p class="tempc"></p>
+
+            <div class="cont">
+                <div class="div">
+                    <p class="conditiontext"></p>
+                    <p class="tempf"></p>
+                </div>
+            </div>
+
+            <div class="cardcontainer">
+                <div class="card">
+                    <div class="for">
+                        <i class="fa-solid fa-wind icon"></i>
+                        <p class="txt">Wind</p>
+                    </div>
+                    <div class="windtxt big"></div>
+                    <p class="small">NW</p>
+                </div>
+                <div class="card">          
+                    <div class="for">
+                        <i class="fa-solid fa-droplet icon"></i>
+                        <p class="txt">Humidity</p>
+                    </div>
+                    <div class="humidity big"></div>
+                </div>
+                <div class="card">
+                    <div class="for">
+                        <i class="fa-solid fa-gauge-high icon"></i>
+                        <p class="txt">Pressure</p>
+                    </div>
+                    <div class="pressure big"></div>
+                    <p class="small">mb</p>
+                </div>
+                <div class="card">
+                    <div class="for">
+                       <i class="fa-regular fa-eye icon"></i>
+                        <p class="txt">Visibility</p>
+                    </div>
+                    <div class="Visibility big"></div>
+                    <p class="small">km</p>
+                </div>
+            </div>
+        </div>
+
+         <div class="lastpage">
+            <div class="heading">Additional information</div>
+            <div class="boxcont">
+                <div class="box">
+                    <p class="b">Cloud Cover</p>
+                    <p class="c cloud"></p>
+
+                    <p class="b">Precipitation</p>
+                    <p class="c Precipitation"></p>
+                </div>
+                <div class="box">
+                    <p class="b">Wind Gust</p>
+                    <p class="c wind "></p>
+
+                    <p class="b">UV Index</p>
+                    <p class="c UV"></p>
+                </div>
+                <div class="box">
+                    <p class="b">Dew Point</p>
+                    <p class="c dew"></p>
+
+                    <p class="b">Wind Chill</p>
+                    <p class="c windchill"></p>
+                </div>
+            </div>
+         </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
