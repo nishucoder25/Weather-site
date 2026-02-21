@@ -1,4 +1,4 @@
-const key = "d55b4f507f934bdc8af80232240508"
+const key = "YOUR_API_KEY"
 
 const form = document.querySelector(".pagesearch")
 
